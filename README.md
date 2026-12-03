@@ -7,6 +7,13 @@ Tugas Besar Subclo-2 (Reasoning): **Fuzzy Systems** — S1 Data Science, Semeste
 > Library yang dipakai hanya `openpyxl` (baca/tulis Excel). Tidak memakai scikit-fuzzy, simpful, dan sejenisnya.
 
 ---
+## Identitas
+
+| | |
+|---|---|
+| **Nama** | Dewi Rahmah Sekar Arum |
+| **NIM** | 108102530003 |
+| **Kampus** | Telkom University Surabaya |
 
 ## Daftar isi
 1. [Deskripsi masalah](#1-deskripsi-masalah)
@@ -19,7 +26,6 @@ Tugas Besar Subclo-2 (Reasoning): **Fuzzy Systems** — S1 Data Science, Semeste
 8. [Verifikasi](#8-verifikasi)
 9. [Struktur repository](#9-struktur-repository)
 10. [Keterbatasan](#10-keterbatasan)
-11. [Anggota kelompok](#11-anggota-kelompok)
 
 ---
 
@@ -185,12 +191,5 @@ Analisis lengkap dan grafik ada di laporan PDF.
 - Bahu MF yang lebar membuat plato skor: pendaftar yang "sepenuhnya layak" tidak dapat dibedakan oleh skor.
 - Hanya dua atribut yang dipakai; faktor lain (jumlah tanggungan, prestasi non-akademik) belum dimodelkan.
 
-## 11. Anggota kelompok
-| Nama | NIM | Peran |
-|---|---|---|
-| _isi_ | _isi_ | _isi_ |
-| _isi_ | _isi_ | _isi_ |
-| _isi_ | _isi_ | _isi_ |
-| _isi_ | _isi_ | _isi_ |
 
 **Penggunaan AI (level AI-4):** sebagian pekerjaan dibantu AI dan dievaluasi kritis oleh kelompok; prompt, output, dan evaluasinya ada di Lampiran A laporan.
